@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Channel Launcher</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Channel Launcher</h1>
+
+        <!-- Category Selection -->
+        <div class="selection-group">
+
+            <label for="categorySearch">Category Name</label>
+
+            <div class="dropdown-container">
+
+                <input
+                    type="text"
+                    id="categorySearch"
+                    class="search-input"
+                    placeholder="Select or search a category..."
+                    autocomplete="off"
+                >
+
+                <div id="categoryDropdown" class="dropdown-list"></div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Channel Selection -->
+        <div class="selection-group">
+
+            <label for="channelSearch">Channel Name</label>
+
+            <div class="dropdown-container">
+
+                <input
+                    type="text"
+                    id="channelSearch"
+                    class="search-input"
+                    placeholder="Select or search a channel..."
+                    autocomplete="off"
+                    disabled
+                >
+
+                <div id="channelDropdown" class="dropdown-list"></div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Action Buttons -->
+        <div class="button-group">
+
+            <button id="randomButton" disabled>
+                Open Random Channel
+            </button>
+
+            <button id="selectedButton" disabled>
+                Open Selected Channel
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
