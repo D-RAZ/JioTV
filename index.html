@@ -1,0 +1,255 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#101522">
+
+    <title>Channel Launcher</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <!-- HEADER -->
+        <header class="header">
+
+            <div class="brand">
+                <div class="brand-icon">▶</div>
+
+                <div>
+                    <h1>Channel Launcher</h1>
+                    <p>Your channels, one destination.</p>
+                </div>
+            </div>
+
+            <div class="header-actions">
+
+                <button
+                    class="header-button"
+                    id="randomButton"
+                    title="Open random channel (R)"
+                >
+                    <span>⤨</span>
+                    Random
+                </button>
+
+            </div>
+
+        </header>
+
+
+        <!-- SEARCH SECTION -->
+        <section class="search-section">
+
+            <div class="search-wrapper">
+
+                <span class="search-icon">⌕</span>
+
+                <input
+                    type="text"
+                    id="channelSearch"
+                    placeholder="Search thousands of channels..."
+                    autocomplete="off"
+                >
+
+                <kbd>/</kbd>
+
+                <button
+                    id="clearSearch"
+                    class="clear-search"
+                    aria-label="Clear search"
+                    hidden
+                >
+                    ✕
+                </button>
+
+                <div
+                    id="searchResults"
+                    class="search-results"
+                ></div>
+
+            </div>
+
+            <p class="search-hint">
+                Search by channel name · Press / to search
+            </p>
+
+        </section>
+
+
+        <!-- MAIN DASHBOARD -->
+        <main id="dashboard">
+
+
+            <!-- RECENTLY WATCHED -->
+            <section
+                class="content-section"
+                id="recentSection"
+                hidden
+            >
+
+                <div class="section-heading">
+
+                    <div>
+                        <h2>Recently Watched</h2>
+                        <p>Continue where you left off.</p>
+                    </div>
+
+                    <button
+                        class="text-button"
+                        id="clearRecent"
+                    >
+                        Clear history
+                    </button>
+
+                </div>
+
+                <div
+                    class="channel-grid horizontal-grid"
+                    id="recentGrid"
+                ></div>
+
+            </section>
+
+
+            <!-- FAVOURITES -->
+            <section
+                class="content-section"
+                id="favoriteSection"
+                hidden
+            >
+
+                <div class="section-heading">
+
+                    <div>
+                        <h2>My Favourites <span class="star">★</span></h2>
+                        <p>Your personally selected channels.</p>
+                    </div>
+
+                </div>
+
+                <div
+                    class="channel-grid"
+                    id="favoriteGrid"
+                ></div>
+
+            </section>
+
+
+            <!-- CATEGORY NAVIGATION -->
+            <section class="content-section">
+
+                <div class="section-heading">
+
+                    <div>
+                        <h2>Browse Categories</h2>
+                        <p>Explore channels by category.</p>
+                    </div>
+
+                </div>
+
+                <div
+                    class="category-grid"
+                    id="categoryGrid"
+                ></div>
+
+            </section>
+
+
+            <!-- CHANNELS -->
+            <section
+                class="content-section"
+                id="channelsSection"
+                hidden
+            >
+
+                <div class="section-heading channel-heading">
+
+                    <div>
+                        <h2 id="channelHeading">All Channels</h2>
+                        <p id="channelDescription">
+                            Select a channel to start watching.
+                        </p>
+                    </div>
+
+                    <div class="channel-actions">
+
+                        <span id="channelCount"></span>
+
+                        <button
+                            class="text-button"
+                            id="channelRandomButton"
+                        >
+                            ⤨ Random
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- ALL CHANNEL FILTER -->
+                <div
+                    class="category-tabs"
+                    id="categoryTabs"
+                ></div>
+
+
+                <!-- CHANNEL GRID -->
+                <div
+                    class="channel-grid"
+                    id="channelGrid"
+                ></div>
+
+                <div
+                    class="empty-state"
+                    id="emptyChannels"
+                    hidden
+                >
+                    <span>📺</span>
+                    <h3>No channels found</h3>
+                    <p>Try another category.</p>
+                </div>
+
+            </section>
+
+
+        </main>
+
+
+        <!-- FOOTER -->
+        <footer class="footer">
+
+            <p>
+                Channel Launcher
+                <span>·</span>
+                <span id="totalChannels">Loading channels...</span>
+            </p>
+
+            <p class="footer-shortcuts">
+                / Search &nbsp;·&nbsp;
+                R Random &nbsp;·&nbsp;
+                F Favourites &nbsp;·&nbsp;
+                Esc Close
+            </p>
+
+        </footer>
+
+    </div>
+
+
+    <!-- TOAST NOTIFICATION -->
+    <div id="toast" class="toast"></div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
